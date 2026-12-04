@@ -7,23 +7,27 @@
 	<style>
 		body { font-family: system-ui; }
 
-		/* all lines visible, current one highlighted */
+		/* reglages pour tout */
 		.karaoke .karaoke-line {
 			font-size: 1.5rem;
 			margin: .4em 0;
 			transition: opacity .2s, color .2s;
 		}
 
-		.karaoke .karaoke-line {
+		/* lignes futurs */
+		.karaoke-line {
 			color: green;
+			opacity: 0.5
 		}
 
-		.karaoke .karaoke-past { 
+		/* lignes passées */
+		.karaoke-past { 
 			color: blue; 
 			opacity: 0.5;
 		}
 
-		.karaoke .karaoke-current {
+		/* ligne actuel */
+		.karaoke-current {
 			opacity: 1;
 			font-weight: bold;
 			color: magenta;
