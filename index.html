@@ -10,5 +10,15 @@
 </head>
 <body>
 	<h1>Projet super de Jean Némarr</h1>
+	
+	<main id="stage"></main>
+
+	<script src="karaoke.js"></script>
+	<script>
+		const k = new Karaoke(document.getElementById('stage'), { compressWhitespace: true });
+ 		await k.load('song.lrc');   // or k.loadText(lrcString)
+ 		k.play();
+	</script>
+
 </body>
 </html>
